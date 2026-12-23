@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nicotfree home page</title>
+<meta name="claude:search" content="Home page design for Nicotfree, an online program for adults quitting cigarettes, vapes and chewing tobacco. Visitors start a five-minute craving timer shown as a glass of tea, explore triggers, compare a 6-day and a 42-day pace, and preview a gift voucher. Turquoise painted walls, tea hills through a window, bold rounded type. A quit smoking landing page or website mock-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@700&family=Anek+Latin:wdth,wght@75..125,400..800&family=Anek+Malayalam:wght@700&display=swap">
+<style>
+/* A tea stall's two-tone painted wall: turquoise above, deep dado below. Tea is the only brown, pink the only accent. No smoke, cigarettes, lighters or steam anywhere: cues can set off cravings. */
+:root{color-scheme:light dark;--wall:light-dark(#8ed6c6,#0e4d53);--dado:light-dark(#0a4c55,#062a30);--paper:light-dark(#fff,#0a393f);--ink:light-dark(#07343b,#e4f5f0);--soft:light-dark(#3b6167,#a9cdc8);--line:light-dark(#b9d9d3,#2b626a);--pink:#cb1a5e;--tea:#b4541d;--tea2:#dc8a3f;--mint:#c9efe5}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "Anek Latin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:112%;font-weight:750;line-height:1.05;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,52px)}h3{font-size:22px;line-height:1.2;letter-spacing:0}p{margin:0;max-width:62ch;text-wrap:pretty}a{color:inherit}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px,calc(50vw - 600px))}.dado{background:var(--dado);color:#e9f8f4}.lead{font-size:19px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:2px solid transparent;border-radius:12px;font:650 17px/1.2 "Anek Latin",sans-serif;text-decoration:none;cursor:pointer;background:var(--pink);color:#fff;transition:transform .12s}
+.btn:active{transform:translateY(2px)}.btn.line{background:none;border-color:currentColor;color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}.dado :focus-visible,.rani :focus-visible{outline-color:#fff}
+.small{font-size:15px;color:var(--soft)}.dado .small{color:#b5d9d3}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--wall);display:flex;align-items:center;gap:26px;padding:12px max(5vw,16px,calc(50vw - 600px))}
+.logo{display:flex;align-items:center;gap:9px;font-size:25px;font-weight:800;font-stretch:112%;letter-spacing:-.02em;text-decoration:none;margin-right:auto}.logo svg{width:25px;height:33px}
+header nav{display:flex;gap:24px}header nav a{text-decoration:none;font-weight:550;padding:10px 0}header nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+header .btn{min-height:46px;padding:8px 18px}@media(max-width:860px){header nav{display:none}}
+.hero{background:var(--wall);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(16px,3vw,48px);align-items:end;padding:8px max(5vw,16px,calc(50vw - 600px)) 0;overflow:hidden}
+.hero>div{align-self:center;padding:24px 0 48px}h1{font-size:clamp(39px,5.9vw,74px);line-height:.98}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero svg{display:block;width:100%;height:auto;max-height:690px}
+.counter{height:26px;background:light-dark(#f4faf8,#7fa9a5);border-bottom:10px solid light-dark(#c3ddd8,#4d7a79)}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}.hero>div{padding:22px 0 8px}.hero .btn{flex:1 1 100%}}
+</style>
+<header>
+  <a class="logo" href="#top"><svg viewBox="0 0 26 34" aria-hidden="true"><path d="M2 2h22l-3 28q-.3 2-2.500 2h-11q-2.200 0-2.500-2z" fill="#fff"/><path d="M4.100 15h17.800l-1.700 14.500q-.1 1-1.200 1H7q-1.100 0-1.200-1z" fill="#b4541d"/><path d="M2 2h22l-3 28q-.3 2-2.500 2h-11q-2.200 0-2.500-2z" fill="none" stroke="var(--ink)" stroke-width="2.200" stroke-linejoin="round"/></svg>Nicotfree</a>
+  <nav aria-label="Main"><a href="#triggers">Triggers</a><a href="#pace">The program</a><a href="#honest">Safety</a><a href="#gift">Gift it</a><a href="#questions">Questions</a></nav>
+  <button class="btn" data-craving>I have a craving</button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div>
+    <h1>Keep the tea break. Quit the nicotine.</h1>
+    <p class="lead">Nicotfree is an online program for adults who want to stop smoking, vaping or chewing tobacco. You learn what sets each craving off, then practise the same moments without it.</p>
+    <div class="acts"><a class="btn" href="#pace">Choose your pace</a><button class="btn line" data-craving>Try the five-minute glass</button></div>
+  </div>
+  <svg viewBox="40 0 640 640" role="img" aria-label="A glass of tea on a counter in front of an open window, with tea hills in morning light outside">
+    <style>.sky1{stop-color:light-dark(#79c4e6,#0a2350)}.sky2{stop-color:light-dark(#ffe3bd,#4a5f97)}.sun{fill:light-dark(#fff6d8,#f3f0dc)}.h1{fill:light-dark(#9cc9cf,#2f4f7c)}.h2{fill:light-dark(#5fae93,#1f5260)}.h3{fill:light-dark(#2f8f5b,#12463f)}.h4{fill:light-dark(#1c7046,#0c3632)}.row{fill:none;stroke:light-dark(#5dbb6c,#1f6652);stroke-width:9;stroke-linecap:round}.row2{fill:none;stroke:light-dark(#48a457,#1a5a48);stroke-width:15;stroke-linecap:round}.wd{fill:light-dark(#0f6a72,#0a3a42)}.wl{fill:light-dark(#1c8790,#12525b)}.wh{fill:light-dark(#d9f3ec,#6fa5a2)}</style>
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop class="sky1"/><stop offset=".75" class="sky2"/></linearGradient>
+      <linearGradient id="chai" x2="1" y2="0"><stop stop-color="#8f3d12"/><stop offset=".55" stop-color="#bb5c20"/><stop offset="1" stop-color="#df8e45"/></linearGradient>
+      <clipPath id="win"><path d="M178 520V214Q178 34 360 34T542 214V520z"/></clipPath>
+      <clipPath id="cup"><path d="M30 40 60 360Q62 374 80 374H200Q218 374 220 360L250 40z"/></clipPath>
+      <clipPath id="near"><path d="M160 470Q300 372 430 412T560 392V540H160z"/></clipPath>
+      <clipPath id="mid"><path d="M160 350Q240 292 330 340T560 318V540H160z"/></clipPath>
+    </defs>
+    <path class="wh" d="M160 530V214Q160 16 360 16T560 214V530z"/>
+    <g clip-path="url(#win)">
+      <rect x="170" y="20" width="380" height="510" fill="url(#sky)"/>
+      <circle class="sun" cx="455" cy="168" r="44"/>
+      <path class="h1" d="M160 280Q215 190 268 238T372 214T462 262T560 226V540H160z"/>
+      <path class="h2" d="M160 306Q250 236 338 290T560 262V540H160z"/>
+      <path class="h3" d="M160 350Q240 292 330 340T560 318V540H160z"/>
+      <g clip-path="url(#mid)" class="row"><path d="M150 372Q240 314 330 362T570 340M150 396Q240 340 330 386T570 364M150 420Q240 366 330 410T570 388M150 444Q240 392 330 434T570 412"/></g>
+      <g class="h4"><path d="M222 336V262" stroke="light-dark(#5b4a3a,#1b2b30)" stroke-width="5"/><ellipse cx="222" cy="262" rx="15" ry="42"/><path d="M505 330V268" stroke="light-dark(#5b4a3a,#1b2b30)" stroke-width="5"/><ellipse cx="505" cy="268" rx="13" ry="37"/><path d="M478 334V292" stroke="light-dark(#5b4a3a,#1b2b30)" stroke-width="4"/><ellipse cx="478" cy="290" rx="10" ry="27"/></g>
+      <path class="h4" d="M160 470Q300 372 430 412T560 392V540H160z"/>
+      <g clip-path="url(#near)" class="row2"><path d="M150 500Q300 400 430 438T570 418M150 536Q300 436 430 472T570 452M150 572Q300 472 430 506T570 486"/></g>
+    </g>
+    <path class="wd" d="M160 214 74 170V556L160 520zM560 214 646 170V556L560 520z"/>
+    <path class="wl" d="M148 226 88 198V340L148 344zM148 362 88 360V530L148 506zM572 226 632 198V340L572 344zM572 362 632 360V530L572 506z"/>
+    <path class="wd" d="M88 222 148 248M88 250 148 272M88 278 148 296M88 306 148 320M632 222 572 248M632 250 572 272M632 278 572 296M632 306 572 320" stroke="light-dark(#0f6a72,#0a3a42)" stroke-width="5"/>
+    <path class="wh" d="M140 516H580V540H140z"/><path d="M140 540H580V552H140z" fill="light-dark(#5cae9f,#083a40)"/>
+    <path d="M150 640 210 620H400L395 640z" fill="light-dark(#0a4c55,#04191d)" opacity=".28"/>
+    <g id="glass" transform="translate(215 238)">
+      <path d="M20 30 52 376Q54 400 78 400H202Q226 400 228 376L260 30z" fill="#e8fbf6" opacity=".34"/>
+      <g clip-path="url(#cup)"><rect class="liq" x="0" y="104" width="280" height="300" fill="url(#chai)"/></g>
+      <ellipse class="top" cx="140" cy="104" rx="104" ry="13" fill="#e9a868"/>
+      <g fill="#fff" opacity=".2"><path d="M62 170H78L94 372H82zM100 170H116L122 372H110zM138 170H154L154 372H142zM178 170H194L184 372H172zM214 170H228L210 372H200z"/></g>
+      <path d="M52 376Q54 400 78 400H202Q226 400 228 376L229 366Q222 384 200 384H80Q58 384 51 366z" fill="#fff" opacity=".55"/>
+      <path d="M236 60 212 340" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+      <path d="M40 66 50 170" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+      <ellipse cx="140" cy="30" rx="120" ry="15" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="5"/>
+    </g>
+    <g><ellipse cx="565" cy="626" rx="92" ry="14" fill="light-dark(#fff,#c5dedb)"/><ellipse cx="565" cy="622" rx="70" ry="8" fill="light-dark(#cfe5e0,#8db3b0)"/>
+      <g stroke="#a8662b" stroke-width="3"><rect x="512" y="596" width="76" height="20" rx="7" fill="#e3a65c"/><rect x="538" y="575" width="76" height="20" rx="7" fill="#efb86f" transform="rotate(7 576 585)"/></g></g>
+  </svg>
+</section>
+<div class="counter"></div>
+
+<style>
+.fact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center;padding-block:clamp(36px,5vw,60px)}.fact h2{font-size:clamp(26px,3.4vw,38px)}.fact p{margin-top:10px}
+@media(max-width:640px){.fact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dado fact">
+  <div><h2>A craving usually passes in 3 to 5 minutes</h2><p>That is about one glass of tea. Our craving button gives you something to do until it is empty. <a href="https://www2.hse.ie/living-well/quit-smoking/get-help-to-quit/cravings-withdrawal/">Source: HSE Ireland</a></p></div>
+  <button class="btn" data-craving>Start the glass</button>
+</section>
+
+<style>
+.trig{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:28px clamp(28px,5vw,72px);margin-top:40px}
+.tabs{display:grid;gap:4px;align-content:start}.tabs button{min-height:54px;text-align:left;font:600 20px/1.2 "Anek Latin",sans-serif;color:inherit;background:none;border:0;border-radius:12px;padding:8px 18px;cursor:pointer}
+.tabs button:hover{background:light-dark(#e6f6f2,#12494f)}.tabs [aria-selected=true]{background:var(--wall)!important}
+#panel{background:var(--wall);border-radius:28px;padding:clamp(24px,4vw,48px);display:grid;gap:26px;align-content:center;min-height:400px}
+#panel q{display:block;font-size:clamp(28px,3.8vw,44px);line-height:1.08;font-weight:750;font-stretch:112%;letter-spacing:-.015em;text-wrap:balance}
+#panel h3{font-size:17px;margin-bottom:4px}#panel p{font-size:19px;max-width:48ch}
+@media(max-width:640px){.trig{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{font-size:17px;padding:8px 12px}#panel{min-height:0}}
+</style>
+<section class="band" id="triggers">
+  <h2>When do you reach for it?</h2>
+  <p class="lead">Every habit has a moment and a belief that goes with it. Pick yours to see how a lesson works: say the belief, question it, then try something else in the same spot.</p>
+  <div class="trig"><div class="tabs" role="tablist" aria-label="Triggers"></div><div id="panel" role="tabpanel" tabindex="0"></div></div>
+</section>
+
+<style>
+#pace{background:light-dark(#d8f3ec,#0c4248)}
+.seg{display:inline-grid;grid-template-columns:1fr 1fr;background:var(--paper);border-radius:14px;padding:5px;margin:32px 0 0}.seg button{min-height:50px;padding:8px 22px;border:0;border-radius:10px;background:none;color:inherit;font:650 17px/1.2 "Anek Latin",sans-serif;cursor:pointer}.seg [aria-pressed=true]{background:var(--dado);color:#fff}
+.sum{display:flex;flex-wrap:wrap;gap:8px 48px;margin:28px 0 40px}.sum div{font-size:17px}.sum b{display:block;font-size:clamp(34px,4.4vw,50px);line-height:1.05;font-stretch:112%;font-weight:750}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.cups{height:132px;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-end;border-bottom:8px solid var(--dado);padding-bottom:0}
+.cup{display:block;width:92px;height:122px;clip-path:polygon(0 0,100% 0,87% 100%,13% 100%);background:linear-gradient(90deg,#fff0 82%,#fff8 82% 88%,#fff0 88%),linear-gradient(#fff 24%,var(--tea2) 24% 29%,var(--tea) 29% 94%,#fff 94%)}
+.slow .cup{width:calc(25% - 5px);max-width:30px;height:42px}
+.quit .cup{background:linear-gradient(90deg,#fff0 82%,#fff8 82% 88%,#fff0 88%),linear-gradient(#fff 24%,#ee5b93 24% 29%,var(--pink) 29% 94%,#fff 94%)}.slow .quit .cup:not(:last-child){background:linear-gradient(#fff 24%,var(--tea2) 24% 29%,var(--tea) 29% 94%,#fff 94%)}
+.steps small{display:block;font-size:15px;margin-top:14px;color:var(--soft)}.steps h3{margin:2px 0 6px}.steps p{font-size:16px;line-height:1.45}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:36px}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr);gap:24px}.steps li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 18px;align-items:end}.cup{width:74px;height:98px}.cups{height:108px}.slow .cup{height:40px}.steps small{margin-top:0}}
+.day{margin-top:56px}.bar{display:flex;gap:4px;margin-top:18px}.bar div{background:var(--dado);color:#fff;padding:14px 14px 12px;min-height:92px;line-height:1.25;font-size:15px;transition:flex-grow .4s}.bar div:first-child{border-radius:12px 0 0 12px}.bar div:last-child{border-radius:0 12px 12px 0}.bar b{display:block;font-size:19px}.mn{display:block;margin-top:6px;font-weight:600;white-space:nowrap}.bar .do{background:var(--tea)}
+@media(max-width:560px){.bar{flex-direction:column}.bar div{flex:none!important;min-height:0;border-radius:0!important;display:flex;justify-content:space-between;align-items:baseline;gap:12px}}
+</style>
+<section class="band" id="pace">
+  <h2>One program, two speeds</h2>
+  <p class="lead">The same six stages either way. Keep using nicotine as you normally do while you learn; you stop on the last day.</p>
+  <div class="seg" role="group" aria-label="Program speed"><button aria-pressed="true" data-p="fast">6 days</button><button aria-pressed="false" data-p="slow">42 days</button></div>
+  <div class="sum" aria-live="polite"></div>
+  <ol class="steps"></ol>
+  <div class="day"><h3>Inside one session</h3><div class="bar"></div><p class="small" style="margin-top:14px">Sample session. A qualified smoking-cessation professional will review every lesson before the program opens.</p></div>
+</section>
+
+<style>
+.after{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(32px,6vw,88px)}
+.thirty{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:12px 8px;margin-top:28px;max-width:460px}.thirty i{height:36px;clip-path:polygon(13% 0,87% 0,100% 100%,0 100%);background:linear-gradient(90deg,#fff0 68%,#fff 68% 80%,#fff0 80%),#a5dccf}
+.slip{background:#0f6670;border-radius:28px;padding:clamp(24px,4vw,44px)}.slip ol{padding-left:1.200em;margin:18px 0 0;display:grid;gap:12px}.slip h2{font-size:clamp(28px,3.4vw,38px)}
+@media(max-width:760px){.after{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dado after">
+  <div><h2>Then 30 days of company</h2><p class="lead">A short check-in each day after you quit, the craving button whenever you want it, and a coach you can book when a day goes badly.</p><div class="thirty" role="img" aria-label="Thirty clean glasses turned upside down, one for each day of support"></div></div>
+  <div class="slip"><h2>If you slip, you have not started over</h2><ol><li>Tell us what happened. There is no counter to reset and no lecture.</li><li>We look at the moment together: where you were, who with, what you felt.</li><li>You repeat only the lesson that fits, then carry on from today.</li></ol></div>
+</section>
+
+<style>
+.rani{background:var(--pink);color:#fff}.rani ul{list-style:none;margin:0;padding:0;display:grid;gap:clamp(22px,3.4vw,40px)}
+.rani li{font-size:clamp(29px,5.200vw,62px);line-height:1.15;font-weight:750;font-stretch:112%;letter-spacing:-.01em;text-wrap:balance}
+.rani [lang=ml]{font-family:"Anek Malayalam","Noto Sans Malayalam",sans-serif;letter-spacing:0;line-height:1.3}.rani [lang=hi]{font-family:"Anek Devanagari","Noto Sans Devanagari",sans-serif;letter-spacing:0;line-height:1.3}
+</style>
+<section class="band rani" aria-label="Languages"><ul><li>Learn it in the language you think in.</li><li lang="ml">നിങ്ങൾ ചിന്തിക്കുന്ന ഭാഷയിൽ പഠിക്കൂ.</li><li lang="hi">जिस भाषा में सोचते हैं, उसी में सीखिए।</li></ul><p style="margin-top:32px;font-size:19px">Lessons are planned in English, Malayalam and Hindi.</p></section>
+
+<style>
+.honest{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(32px,6vw,88px)}.honest dl{margin:0;display:grid;gap:28px}.honest dt{font-size:22px;font-weight:700;font-stretch:112%;line-height:1.2}.honest dd{margin:6px 0 0;max-width:62ch}
+.call{background:var(--wall);border-radius:20px;padding:24px;margin-top:32px}.call a{display:block;font-size:clamp(30px,4vw,40px);font-weight:800;line-height:1.2;text-decoration:none;white-space:nowrap}
+@media(max-width:760px){.honest{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band honest" id="honest">
+  <div><h2>We have no success rate to show you yet</h2><p class="lead">Nicotfree is new. When we have measured our own results we will publish them here, including the people it did not work for.</p>
+  <div class="call"><h3>Want to talk to someone today?</h3><a href="tel:1800112356">1800 112 356</a><p>India’s National Tobacco Quit Line. Free counselling in English, Hindi and many regional languages. Closed on Mondays.</p></div></div>
+  <dl>
+    <div><dt>Talk to your doctor first if any of these apply</dt><dd>You are pregnant, you have a physical or mental health condition, or you take medicine regularly. Stopping smoking can change how some medicines work. Nicotfree does not replace medical care.</dd></div>
+    <div><dt>Patches, gum and quit medicines are welcome</dt><dd>Approved treatments can ease withdrawal, and you can use them alongside the program. Ask a doctor or pharmacist which one suits you.</dd></div>
+    <div><dt>Cravings may still come</dt><dd>We will not promise you a quit with no cravings, or one that is guaranteed to last. We will help you prepare for them.</dd></div>
+    <div><dt>Your answers belong to you</dt><dd>What you tell us about your health and habits will be encrypted, used only with your consent, and yours to download or delete.</dd></div>
+    <div><dt>For adults</dt><dd>The program is for people aged 18 and over.</dd></div>
+  </dl>
+</section>
+
+<style>
+#gift{background:var(--wall)}.gift{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(28px,5vw,72px);align-items:center}
+label{display:grid;gap:6px;font-weight:600;font-size:16px}input:not([type=checkbox]),select{width:100%;min-height:50px;border:2px solid light-dark(#4d8a86,#4f8f90);border-radius:12px;background:var(--paper);color:var(--ink);font:400 17px "Anek Latin",sans-serif;padding:8px 14px}
+.fields{display:grid;gap:16px;margin-top:28px}
+.vouch{background:#fff;color:#07343b;border-radius:20px;display:grid;grid-template-columns:minmax(0,1fr) 34%;overflow:hidden;min-height:320px;-webkit-mask:radial-gradient(circle 14px at 66% 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 14px at 66% 100%,#0000 98%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 14px at 66% 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 14px at 66% 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
+.vouch>div:first-child{padding:clamp(20px,3vw,36px);display:flex;flex-direction:column;gap:14px;overflow-wrap:anywhere}.vouch strong{font-size:clamp(26px,3.4vw,40px);line-height:1.05;font-stretch:112%;font-weight:750}.vouch p{font-size:18px}.vouch span{margin-top:auto;font-weight:600}
+.stub{background:var(--tea);border-left:3px dashed #fff;display:grid;place-items:end center}.stub svg{width:74%;height:auto;display:block;margin-bottom:26px}
+@media(max-width:760px){.gift{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="gift"><div class="gift">
+  <div><h2>Gift it to someone who has asked for help</h2><p class="lead">It works best when they already want to stop. Write the voucher and see it change.</p>
+    <div class="fields"><label for="gto">Their name<input id="gto" maxlength="24" value="Suresh" autocomplete="off"></label><label for="gmsg">Your message<input id="gmsg" maxlength="90" value="Whenever you are ready. I will bring the tea."></label><label for="gfrom">Your name<input id="gfrom" maxlength="24" value="Meera" autocomplete="off"></label></div></div>
+  <div><div class="vouch" aria-live="polite"><div><strong id="vto"></strong><p id="vmsg"></p><span id="vfrom"></span></div><div class="stub"><svg viewBox="0 0 280 410" id="stubcup" aria-hidden="true"></svg></div></div><p class="small" style="margin-top:14px;color:var(--ink)">Sample voucher. It covers either speed, and they choose when to start.</p></div>
+</div></section>
+
+<style>
+.faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:28px clamp(28px,5vw,72px)}details{border-bottom:2px solid var(--line)}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;font-size:20px;font-weight:650;line-height:1.25}summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none;width:12px;height:12px;border:solid var(--pink);border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .2s;margin-right:6px}[open] summary::after{transform:rotate(225deg)}details p{padding:0 0 22px}
+@media(max-width:760px){.faq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band faq" id="questions"><h2>Questions people ask first</h2><div>
+  <details open><summary>Do I have to stop on day one?</summary><p>No. You carry on as usual while you learn, because noticing the habit is part of the work. You choose your quit day when you choose your speed. If you would rather stop sooner, or your doctor advises it, do that.</p></details>
+  <details><summary>I have tried before and gone back. Is this for me?</summary><p>Yes. Past attempts tell you which moments are hardest, so the first questions ask about them and your lessons start there.</p></details>
+  <details><summary>Does it work for vapes, gutka and khaini?</summary><p>The program is being written for cigarettes, beedis, vapes and chewed tobacco. You tell us what you use, and the examples and exercises change to match.</p></details>
+  <details><summary>What is the psychology behind it?</summary><p>Three approaches. Cognitive behavioural therapy links a situation to the thought and action that follow it. Rational emotive behaviour therapy questions beliefs such as “I need it to relax”. Guided relaxation audio lets you rehearse a hard moment before it arrives.</p></details>
+  <details><summary>What will it cost?</summary><p>Prices and the refund policy will be shown here before sign-up opens.</p></details>
+  <details><summary>Where are the success stories?</summary><p>There are none yet. We will only publish real reviews, from people who used the program and agreed to be quoted.</p></details>
+</div></section>
+
+<style>
+.book{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:36px clamp(32px,6vw,88px);align-items:center;background:light-dark(#d8f3ec,#0c4248)}
+.cover{background:var(--pink);color:#fff;aspect-ratio:3/4;border-radius:4px 14px 14px 4px;border-left:14px solid #96103f;padding:24px 20px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;max-width:300px}.cover b{font-size:32px;line-height:1.02;font-stretch:112%;font-weight:800}.cover svg{width:62%;align-self:flex-end;margin-bottom:-56px}
+.book form{display:grid;gap:16px;margin-top:26px;max-width:520px}.ck{grid-template-columns:24px minmax(0,1fr);gap:12px;font-weight:400;align-items:start}.ck input{width:24px;height:24px;margin:0;accent-color:var(--pink)}#fmsg:empty{display:none}#fmsg{font-weight:600}
+@media(max-width:640px){.book{grid-template-columns:minmax(0,1fr)}.cover{max-width:230px}}
+</style>
+<section class="band book" id="book">
+  <div class="cover"><b>The tea-break notebook</b><svg viewBox="0 0 280 410" id="bookcup" aria-hidden="true"></svg></div>
+  <div><h2>Start with the free e-book</h2><p class="lead">A week of pages for noting when you reach for it, what you felt, and what else that minute could hold.</p>
+  <form id="bform" novalidate><label for="bmail">Email address<input id="bmail" type="email" autocomplete="email" placeholder="you@example.com"></label><label class="ck" for="bok"><input id="bok" type="checkbox"><span>Send me the e-book by email. I can ask you to delete my address at any time.</span></label><div><button class="btn">Send me the e-book</button></div><p id="fmsg" role="status"></p></form></div>
+</section>
+</main>
+
+<style>
+footer{border-top:26px solid light-dark(#c3ddd8,#4d7a79);display:grid;grid-template-columns:minmax(0,1.500fr) minmax(0,1fr) minmax(0,1.500fr);gap:32px 48px;padding-block:52px!important}footer .logo{color:#fff;--ink:#fff}footer ul{list-style:none;margin:0;padding:0}footer li a{display:inline-block;padding:8px 0;text-decoration:none}footer li a:hover{text-decoration:underline}footer p{font-size:16px;margin-top:12px}
+@media(max-width:760px){footer{grid-template-columns:minmax(0,1fr)!important}}
+</style>
+<footer class="band dado">
+  <div><a class="logo" href="#top"><svg viewBox="0 0 26 34" aria-hidden="true"><path d="M4.100 15h17.800l-1.700 14.500q-.1 1-1.200 1H7q-1.100 0-1.200-1z" fill="#dc8a3f"/><path d="M2 2h22l-3 28q-.3 2-2.500 2h-11q-2.200 0-2.500-2z" fill="none" stroke="#fff" stroke-width="2.200" stroke-linejoin="round"/></svg>Nicotfree</a><p>An online program for adults who want to stop smoking, vaping or chewing tobacco.</p></div>
+  <ul><li><a href="#triggers">Triggers</a></li><li><a href="#pace">The program</a></li><li><a href="#gift">Gift it</a></li><li><a href="#book">Free e-book</a></li><li><a href="#questions">Questions</a></li></ul>
+  <div><h3>Not medical care</h3><p>Nicotfree supports a decision to quit. It does not diagnose or treat any condition. Privacy, terms and refund policies will be published before sign-up opens.</p></div>
+</footer>
+
+<style>
+dialog{border:0;padding:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--wall);color:var(--ink)}dialog::backdrop{background:var(--dado)}
+.ride{min-height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(24px,5vw,80px);padding:20px max(5vw,16px,calc(50vw - 560px));align-items:center;background:linear-gradient(#0000 82%,var(--dado) 82%)}
+.ride svg{width:100%;height:min(74vh,640px);display:block;align-self:end;margin-bottom:9vh}.liq,.top{transition:y 5s ease-in-out,cy 5s ease-in-out,rx 5s ease-in-out}
+#cue{font-size:clamp(40px,6vw,72px);font-weight:750;font-stretch:112%;line-height:1;letter-spacing:-.015em}#left{font-size:19px;margin:12px 0 26px;font-variant-numeric:tabular-nums}
+.pick{display:flex;flex-wrap:wrap;gap:8px}.pick button{min-height:44px;border:2px solid currentColor;border-radius:22px;background:none;color:inherit;font:600 16px "Anek Latin",sans-serif;padding:6px 16px;cursor:pointer}.pick [aria-pressed=true]{background:var(--ink);color:var(--wall)}
+#tip{font-size:20px;min-height:6.400em;margin-top:18px}.ride .acts{margin-top:8px}
+@media(max-width:640px){.ride{grid-template-columns:minmax(0,1fr);gap:0;align-content:start;background:var(--wall)}.ride svg{height:32vh;margin:8px 0 18px}#tip{font-size:18px}}
+</style>
+<dialog id="ride" aria-labelledby="cue"><div class="ride">
+  <svg viewBox="0 0 280 410" id="ridecup" aria-hidden="true"></svg>
+  <div><h2 id="cue">Breathe in</h2><p id="left"></p><div class="pick" role="group" aria-label="Something to do while you wait"></div><p id="tip"></p><div class="acts"><button class="btn" id="stop">Pause</button><button class="btn line" id="shut">Close</button></div></div>
+</div></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* cups drawn from the hero glass */
+for(const id of['ridecup','stubcup','bookcup'])$('#'+id).innerHTML=$('#glass').innerHTML;
+const level=(svg,f)=>{const y=372-268*f,w=110-30*(y-40)/320,l=svg.querySelector('.liq'),t=svg.querySelector('.top');l.style.y=y+'px';l.setAttribute('y',y);t.setAttribute('cy',y);t.style.cy=y+'px';t.setAttribute('rx',w);t.style.rx=w+'px';t.style.opacity=f<=.01?0:1};
+
+/* triggers */
+const T=[['With tea','Tea isn’t tea without one.','What does the first sip taste like, before you light up or lift the vape?','Have today’s tea somewhere you have never smoked, holding the glass in your other hand.'],
+['After a meal','It helps me digest.','People who have never smoked finish their meals too. What tells them the meal is over?','End the meal another way: a pinch of fennel, a rinse, a two-minute walk.'],
+['Under stress','It’s the only thing that calms me down.','How much of that tension was waiting for the next dose of nicotine?','Breathe out for longer than you breathe in, six times. Then look at the problem again.'],
+['On a call','I think better with something in my hand.','Is it the nicotine, or the walking about and the pause?','Take the next call standing up, pen in hand. Keep the pause, leave the pack indoors.'],
+['With friends','I’ll be the odd one out.','Who else in the group has said they would like to stop?','Say it once, plainly: “I’m off it this week.” Then go out with them and take a glass of something.'],
+['When bored','It fills the gap.','How long is the gap, really? Time it once.','Write down three things that fit in five minutes, and keep the list where you kept the pack.']];
+const tabs=$('.tabs'),panel=$('#panel');
+tabs.innerHTML=T.map((t,i)=>`<button role="tab" id="t${i}" aria-controls="panel">${t[0]}</button>`).join('');
+const show=i=>{const t=T[i];[...tabs.children].forEach((b,j)=>{b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1});panel.setAttribute('aria-labelledby','t'+i);
+panel.innerHTML=`<q>${t[1]}</q><div><h3>Question it</h3><p>${t[2]}</p></div><div><h3>Try this instead</h3><p>${t[3]}</p></div>`};
+tabs.onclick=e=>{const i=[...tabs.children].indexOf(e.target.closest('button'));if(i>=0)show(i)};
+tabs.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();const i=([...tabs.children].indexOf(document.activeElement)+d+T.length)%T.length;show(i);tabs.children[i].focus()};
+show(0);
+
+/* pace */
+const S=[['Notice','Note each time you use it and what came just before.'],['Question','Test what you believe it does for you.'],['Loosen','Delay it, move it, change hands. Break the autopilot.'],['Swap','Choose a replacement for each of your own triggers.'],['Rehearse','Run through a hard day with guided audio.'],['Quit','Clear the house, tell one person, have your last one.']];
+const P={fast:{sum:[['60–90 min','each day'],['6–9 hours','in total'],['Day 6','is your quit day']],bar:[15,15,30,15]},slow:{sum:[['10–15 min','each day'],['7–10½ hours','in total'],['Day 42','is your quit day']],bar:[3,3,4,2]}};
+const B=[['Watch','a short lesson'],['Read','the idea behind it'],['Practise','in your own day'],['Listen','guided audio']];
+const pace=p=>{$$('[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p));
+$('.sum').innerHTML=P[p].sum.map(s=>`<div><b>${s[0]}</b>${s[1]}</div>`).join('');
+$('.steps').className='steps '+p;
+$('.steps').innerHTML=S.map((s,i)=>`<li${i===5?' class="quit"':''}><div class="cups" aria-hidden="true">${'<i class="cup"></i>'.repeat(p==='fast'?1:7)}</div><div><small>${p==='fast'?'Day':'Week'} ${i+1}</small><h3>${s[0]}</h3><p>${s[1]}</p></div></li>`).join('');
+$('.bar').innerHTML=B.map((b,i)=>`<div style="flex:${P[p].bar[i]} 1 0"${i===2?' class="do"':''}><span><b>${b[0]}</b>${b[1]}</span> <span class="mn">${P[p].bar[i]} min</span></div>`).join('')};
+$$('[data-p]').forEach(b=>b.onclick=()=>pace(b.dataset.p));pace('fast');
+$('.thirty').innerHTML='<i></i>'.repeat(30);
+
+/* voucher */
+const v=()=>{$('#vto').textContent=($('#gto').value.trim()||'Someone you love')+', this is for you';$('#vmsg').textContent=$('#gmsg').value;$('#vfrom').textContent=$('#gfrom').value.trim()?'From '+$('#gfrom').value.trim():''};
+$('.fields').oninput=v;v();
+
+/* e-book */
+$('#bform').onsubmit=e=>{e.preventDefault();const m=$('#bmail'),f=$('#fmsg');
+if(!/^\S+@\S+\.\S+$/.test(m.value)){f.textContent='Enter a full email address, such as you@example.com.';m.focus();return}
+if(!$('#bok').checked){f.textContent='Tick the box so we have your permission to email you.';$('#bok').focus();return}
+e.target.reset();f.textContent='This is a design preview, so nothing was sent or saved. The live site will email the e-book.'};
+
+/* craving glass: 30 breaths of 10 seconds */
+const W=[['Just breathe','In for four, out for six. The tea goes down one sip with every breath out.'],['Look around','Name five things you can see, four you can touch, three you can hear, two you can smell and one you can taste.'],['Use your hands','Wash your face, fill a bottle of water, or tidy one shelf. Anything that needs both hands.'],['Describe the urge','Where do you feel it: chest, throat, hands? Score it out of ten now, and again when the glass is half empty.']];
+const R=$('#ride'),cup=$('#ridecup'),pick=$('.pick');let sec=0,run=false,clock;
+pick.innerHTML=W.map(w=>`<button>${w[0]}</button>`).join('');
+const tip=i=>{[...pick.children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('#tip').textContent=W[i][1]};
+pick.onclick=e=>{const i=[...pick.children].indexOf(e.target.closest('button'));if(i>=0)tip(i)};
+const draw=()=>{const s=300-sec;if(!s){run=false;clearInterval(clock);$('#cue').textContent='The glass is empty';$('#left').textContent='You waited five minutes.';$('#tip').textContent='Notice how strong the urge is now. If it is still there, pour another glass, or call the National Tobacco Quit Line in India on 1800 112 356.';$('#stop').textContent='Pour another';level(cup,0);return}
+$('#cue').textContent=sec%10<4?'Breathe in':'Breathe out';$('#left').textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')} left in the glass`;level(cup,1-(Math.floor(sec/10)+(sec%10<4?0:1))/30)};
+const go=()=>{clearInterval(clock);run=true;$('#stop').textContent='Pause';clock=setInterval(()=>{sec++;draw()},1000)};
+const start=()=>{sec=0;tip(0);draw();go()};
+$$('[data-craving]').forEach(b=>b.onclick=()=>{R.showModal();$('#stop').focus();start()});
+$('#stop').onclick=()=>{if(sec>=300)return start();if(run){clearInterval(clock);run=false;$('#stop').textContent='Carry on';$('#cue').textContent='Paused'}else{draw();go()}};
+$('#shut').onclick=()=>R.close();R.onclose=()=>{clearInterval(clock);run=false};
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
